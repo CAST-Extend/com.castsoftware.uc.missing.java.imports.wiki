@@ -94,7 +94,7 @@ See Outputs
  ## 5.1 Outputs
 
 **Unknown Classes**<br>
-![](https://github.com/CAST-Extend/com.castsoftware.uc.missingJavaImports/master/UnknownJavaClasses.pngg)
+![](https://github.com/CAST-Extend/com.castsoftware.uc.missing.java.imports/blob/main/UnknownJavaClasses.png?raw=true)
 
 ***
 
